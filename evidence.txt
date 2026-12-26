@@ -1,0 +1,20 @@
+test_below_threshold (test_soc.Tests.test_below_threshold) ... ok
+test_dedup_and_order (test_soc.Tests.test_dedup_and_order) ... ok
+test_determinism (test_soc.Tests.test_determinism) ... ok
+test_grouping (test_soc.Tests.test_grouping) ... ok
+test_privileges (test_soc.Tests.test_privileges) ... ok
+test_reject_malformed (test_soc.Tests.test_reject_malformed) ... ok
+test_success_after_failures (test_soc.Tests.test_success_after_failures) ... ok
+test_threshold (test_soc.Tests.test_threshold) ... ok
+test_timezone (test_soc.Tests.test_timezone) ... ok
+test_window (test_soc.Tests.test_window) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.054s
+
+OK
+Accepted 9, rejected 0, alerts 4
+MEDIUM AUTH-01 lab-user a51fcfd43718
+HIGH AUTH-02 lab-user 1f7a7a852902
+MEDIUM IAM-01 lab-user 9dd8cfb511a9
+MEDIUM EDR-01 lab-user f079e3a75aa7

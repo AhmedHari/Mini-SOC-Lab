@@ -1,0 +1,74 @@
+{
+  "input_sha256": "c6b03bf9ff7074cd89d541b2b973160f5d78d3ac60fc603ced7fd53a517bb7ee",
+  "source": "synthetic training logs",
+  "accepted": 9,
+  "rejected": [],
+  "alert_count": 4,
+  "alerts": [
+    {
+      "alert_id": "a51fcfd43718",
+      "rule": "AUTH-01",
+      "severity": "medium",
+      "user": "lab-user",
+      "host": "lab-dc",
+      "source": "192.0.2.10",
+      "time": "2026-01-01T00:02:00+00:00",
+      "event_ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "description": "At least five failed sign-ins within five minutes.",
+      "disposition": "needs investigation"
+    },
+    {
+      "alert_id": "1f7a7a852902",
+      "rule": "AUTH-02",
+      "severity": "high",
+      "user": "lab-user",
+      "host": "lab-dc",
+      "source": "192.0.2.10",
+      "time": "2026-01-01T00:02:30+00:00",
+      "event_ids": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "description": "Successful sign-in after repeated failures; confirm identity and authorization.",
+      "disposition": "needs investigation"
+    },
+    {
+      "alert_id": "9dd8cfb511a9",
+      "rule": "IAM-01",
+      "severity": "medium",
+      "user": "lab-user",
+      "host": "lab-dc",
+      "source": "192.0.2.10",
+      "time": "2026-01-01T00:03:00+00:00",
+      "event_ids": [
+        "6"
+      ],
+      "description": "Privilege change observed; confirm approved change record.",
+      "disposition": "needs investigation"
+    },
+    {
+      "alert_id": "f079e3a75aa7",
+      "rule": "EDR-01",
+      "severity": "medium",
+      "user": "lab-user",
+      "host": "lab-dc",
+      "source": "192.0.2.10",
+      "time": "2026-01-01T00:03:30+00:00",
+      "event_ids": [
+        "7"
+      ],
+      "description": "Endpoint alert received; inspect original alert context.",
+      "disposition": "needs investigation"
+    }
+  ]
+}
